@@ -51,6 +51,7 @@ A collection of awesome AI projects that you can use on your products as API, fr
 
 - [ElevenLabs](https://elevenlabs.io/api) - Elevate your projects with the fastest & most powerful text to speech & voice API. Quickly generate AI voices in multiple languages for your chatbots, agents, LLMs, websites, apps and more.
 - [DupDub](https://www.dupdub.com/api) - Text-to-speech open API.
+- [60db](https://docs.60db.ai/introduction) - REST API for streaming text-to-speech, speech-to-text with speaker labels, and voice cloning.
 - [Open Ai - text-to-speech](https://platform.openai.com/docs/guides/text-to-speech)
 - [Open Ai - speech-to-text](https://platform.openai.com/docs/guides/speech-to-text)
 
