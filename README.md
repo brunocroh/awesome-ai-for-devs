@@ -38,6 +38,7 @@ A collection of awesome AI projects that you can use on your products as API, fr
 - [Google PaLM 2 for Chat](https://cloud.google.com/vertex-ai/docs/generative-ai/model-reference/text-chat) - foundation model is a large language model (LLM) that excels at language understanding, language generation, and conversations. This chat model is fine-tuned to conduct natural multi-turn conversations, and is ideal for text tasks about code that require back-and-forth interactions.
 - [Perplexity](https://docs.perplexity.ai/reference/post_chat_completions) - Here, you'll find documentation and examples that will help you get started with blazingly fast LLM inference.
 - [OpenAI Chat](https://platform.openai.com/docs/api-reference/chat) - Given a list of messages comprising a conversation, the model will return a response.
+- [Outrun](https://outrun.to/) - Prepaid OpenAI-compatible AI API. One key reaches 100+ text, image, video and speech models at published per-model prices.
 
 ### Models
 
