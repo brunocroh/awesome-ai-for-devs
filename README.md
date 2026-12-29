@@ -96,3 +96,4 @@ _Platforms that provide more that just one API_
 - [LlamaIndex](https://www.llamaindex.ai/) - Turn your enterprise data into production-ready LLM applications
 - [LangChain](https://www.langchain.com/) - Applications that can reason. Powered by LangChain.
 - [crew.ai](crewai.io) - Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.
+- [Alook](https://alook.ai/claude-group-chat) - Alook (alook.ai): open-source multiplayer AI team chat for teams, clients & local agents (connect local Claude Code, Codex, and OpenCode into shared team rooms with zero token markup).
